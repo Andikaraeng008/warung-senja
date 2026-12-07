@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warung Senja — The Night the Lanterns Went Out</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b1730'/%3E%3Cellipse cx='32' cy='34' rx='17' ry='23' fill='%23ffc857'/%3E%3Cpath d='M20 20h24M20 48h24M32 11v46' stroke='%23b8323f' stroke-width='4'/%3E%3C/svg%3E">
+  <style>
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #160f24;
+      overflow: hidden;
+    }
+    body {
+      display: grid;
+      place-items: center;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    canvas {
+      display: block;
+      width: min(100vw, calc(100vh * 16 / 9));
+      height: min(100vh, calc(100vw * 9 / 16));
+      background: #241233;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, .55);
+      cursor: pointer;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720" tabindex="0"
+    aria-label="Warung Senja, a point and click story game"></canvas>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
